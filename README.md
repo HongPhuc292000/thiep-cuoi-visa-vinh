@@ -60,5 +60,5 @@ Kiểm tra giao diện ở chiều rộng 320, 390, 768 và 1440px; mở thiệp
 
 Chạy `npm run test:guestbook` để kiểm tra logic bảo vệ Apps Script bằng mô phỏng dịch vụ; chạy `node scripts/verify-guestbook.cjs` để kiểm tra giao diện/API giả lập. Google Sheets thật phải được kiểm tra sau khi thiết lập tài khoản theo hướng dẫn.
 
-Lịch trình theo thiệp mời: 17:30 ngày 15/01/2027, đón khách và dự tiệc mừng lễ vu quy. Album dùng 8 ảnh trong `assets/album/`.
+Lịch trình ngày 15/01/2027: 17h00 Đón khách; 17h30 Bắt đầu lễ vu quy; 18h00 Khai tiệc, cắt bánh, nâng ly. Album dùng 8 ảnh trong `assets/album/`.
 # thiep-cuoi-visa-vinh
