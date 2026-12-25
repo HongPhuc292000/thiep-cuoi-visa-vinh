@@ -22,7 +22,7 @@ Website dùng HTML, CSS và JavaScript thuần. Không cần cài thư viện đ
 - Tự cuộn nhẹ khoảng 2 giây sau khi hiệu ứng mở thiệp kết thúc (2,6 giây khi mở thẳng bằng URL), tốc độ 32px/giây. Dừng khi khách cuộn, chạm, nhấn phím điều hướng hoặc tương tác; không tự cuộn nếu thiết bị bật chế độ giảm chuyển động.
 - Thông tin hai gia đình, lễ thành hôn, tiệc cưới, lịch và lịch trình.
 - Album 8 ảnh với hiệu ứng 3D, chuyển ảnh, vuốt trên điện thoại và xem toàn màn hình trong hộp thoại.
-- Thông tin tiệc mừng lễ vu quy Vi Sa & Lê Anh Kiệt: 17:00 thứ Bảy, ngày 09/01/2027 (02 tháng 12 năm Bính Ngọ), tại Khách sạn Mường Thanh Con Cuông, thôn Lam Sơn, xã Con Cuông, tỉnh Nghệ An; lịch, đếm ngược và liên kết bản đồ đồng bộ theo thiệp giấy.
+- Thông tin tiệc mừng lễ vu quy Vi Sa & Lê Anh Kiệt: 17:30 thứ Sáu, ngày 15/01/2027 (08 tháng 12 năm Bính Ngọ), tại Sảnh 2 - Tầng 1 - Diamond Palace, Khách sạn Giao Tế, Số 9 Hồ Tùng Mậu, P. Thành Vinh, Tỉnh Nghệ An.
 - Bản đồ, chỉ đường và thêm sự kiện vào Google Calendar.
 - Xác nhận tham dự và sổ lưu bút. Đã bỏ nút gợi ý lời chúc và liên kết footer Chung Đôi.
 - Nhạc nền “50 năm về sau” theo bản demo, phát lặp khi mở thiệp, nút bật/tắt ở góc dưới bên phải. Nếu trình duyệt chặn tự phát, nhấn nút nhạc để nghe.
@@ -60,5 +60,5 @@ Kiểm tra giao diện ở chiều rộng 320, 390, 768 và 1440px; mở thiệp
 
 Chạy `npm run test:guestbook` để kiểm tra logic bảo vệ Apps Script bằng mô phỏng dịch vụ; chạy `node scripts/verify-guestbook.cjs` để kiểm tra giao diện/API giả lập. Google Sheets thật phải được kiểm tra sau khi thiết lập tài khoản theo hướng dẫn.
 
-Lịch trình nhà gái: 17:00 đón khách; 17:30 bắt đầu lễ cưới; 18:00 khai tiệc; 18:30 cắt bánh nâng ly; 19:00 party time. Album dùng 8 ảnh trong `assets/album/`. Địa điểm: https://maps.app.goo.gl/jdMwwL8FnJ6TzP8y5?g_st=iz
+Lịch trình theo thiệp mời: 17:30 ngày 15/01/2027, đón khách và dự tiệc mừng lễ vu quy. Album dùng 8 ảnh trong `assets/album/`.
 # thiep-cuoi-visa-vinh
