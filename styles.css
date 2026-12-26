@@ -112,3 +112,11 @@ dialog.modal::backdrop { background: #180406b3; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition-duration: 0s !important; }
 }
+
+.album-portrait-crop {
+  width: min(100%, calc((100dvh - 180px) * 2 / 3));
+  height: auto;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  object-position: center;
+}

@@ -21,7 +21,7 @@ Website dùng HTML, CSS và JavaScript thuần. Không cần cài thư viện đ
 - Mở thiệp theo mẫu: dấu sáp phóng nhẹ rồi tan biến với vòng sáng, tấm thiệp bay lên và trái tim tỏa ra, sau đó hiện nội dung (khoảng 1,4 giây).
 - Tự cuộn nhẹ khoảng 2 giây sau khi hiệu ứng mở thiệp kết thúc (2,6 giây khi mở thẳng bằng URL), tốc độ 32px/giây. Dừng khi khách cuộn, chạm, nhấn phím điều hướng hoặc tương tác; không tự cuộn nếu thiết bị bật chế độ giảm chuyển động.
 - Thông tin hai gia đình, lễ thành hôn, tiệc cưới, lịch và lịch trình.
-- Album 8 ảnh với hiệu ứng 3D, chuyển ảnh, vuốt trên điện thoại và xem toàn màn hình trong hộp thoại.
+- Album 11 ảnh với hiệu ứng 3D, chuyển ảnh, vuốt trên điện thoại và xem toàn màn hình trong hộp thoại.
 - Thông tin tiệc mừng lễ vu quy Vi Sa & Lê Anh Kiệt: 17:30 thứ Sáu, ngày 15/01/2027 (08 tháng 12 năm Bính Ngọ), tại Sảnh 2 - Tầng 1 - Diamond Palace, Khách sạn Giao Tế, Số 9 Hồ Tùng Mậu, P. Thành Vinh, Tỉnh Nghệ An.
 - Bản đồ, chỉ đường và thêm sự kiện vào Google Calendar.
 - Xác nhận tham dự và sổ lưu bút. Đã bỏ nút gợi ý lời chúc và liên kết footer Chung Đôi.

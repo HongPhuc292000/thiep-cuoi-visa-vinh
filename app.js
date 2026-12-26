@@ -230,6 +230,8 @@
   const wrap = index => (index + photos.length) % photos.length;
   function updateLightbox() {
     lightboxImage.src = photos[activePhoto].src;
+    lightboxImage.classList.toggle('album-portrait-crop', photos[activePhoto].dataset.portraitCrop === 'true');
+    lightboxImage.style.objectPosition = photos[activePhoto].style.objectPosition || '50% 50%';
     lightboxImage.alt = `Ảnh cưới ${activePhoto + 1}`;
     lightboxCounter.textContent = `${activePhoto + 1} / ${photos.length}`;
     thumbs.forEach((thumb, index) => {
